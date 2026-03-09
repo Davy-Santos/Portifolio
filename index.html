@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/css/reset.css">
+  <link rel="stylesheet" href="./src/css/style.css">
+  <link rel="stylesheet" href="./src/css/vars.css">
+  <link rel="stylesheet" href="./src/css/animation.css">
+  <link rel="stylesheet" href="./src/css/media.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="icon" href="./src/IMG/yggdrasil.jpg">
+  
+  
+  <title>Davy Santos</title>
+</head>
+
+<body>
+
+  <!--Barra de navegação-->
+  <section class="navbar">
+    <!--Icones de https://fontawesome.com/-->
+    <a href="#begin" class="home"><i class="fa-solid fa-house-chimney"></i> Início</a>
+    <a href="#about" class="sobre"><i class="fa-solid fa-book-open"></i> Sobre</a>
+    <a href="#techs" class="tecnologias"><i class="fa-solid fa-gears"></i> Tecnologias</a>
+    <a href="#projects" class="projetos"><i class="fa-solid fa-folder-open"></i> Projetos</a>
+    <div class="dropdown">
+      <button onclick="toggleDropdown()" class="dropbtn"><i class="fa-solid fa-user"></i> Conecte-se comigo
+      </button>
+      <div id="dropdownContent" class="dropdown-content">
+        <a href="https://github.com/Davy-Santos" target="_blank"><i class="fa-brands fa-github"></i> Github</a>
+        <a href="https://www.linkedin.com/in/davy-santos-431792232" target="_blank"><i
+            class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="https://instagram.com/davy_dev" target="_blank"><i class="fa-brands fa-square-instagram"></i>
+          Instagram</a>
+        <a href="http://wa.me/5561993267500" target="_blank"><i class="fa-brands fa-square-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!--Titulo-->
+  <header id="begin">
+    <h1 class="begin__title">Davy Alexandre de Oliveira Santos</h1>
+    <h2 class="begin__typing-animation">Desenvolvedor Front-End</h2>
+  </header>
+
+  <!--Sobre-->
+  <section id="about">
+    <h1 class="about__title"><i class="fa-solid fa-book-open"></i>Sobre</h1>
+    <div class="about__content">
+      <img class="about__image" src="./src/IMG/me(i).jpg" alt="Minha foto" style="border-radius: 10%;">
+      <div class="about__text">
+        <p>
+          Desenvolvedor Front-End em formação, cursando o 5º semestre de Análise e Desenvolvimento de Sistemas. Meu foco principal é a criação de interfaces modernas, responsivas e intuitivas, utilizando HTML5, CSS3 e JavaScript (ES6+).
+        </p>
+
+        <p>
+          Tenho experiência no uso de Git e GitHub para versionamento e colaboração, aplicando boas práticas de desenvolvimento e Clean Code em todos os meus projetos. Busco constantemente aprimorar a performance e a interatividade das aplicações que desenvolvo, garantindo que a experiência do usuário seja fluida em qualquer dispositivo. Atualmente, busco minha primeira oportunidade para contribuir com soluções criativas e evoluir tecnicamente no ecossistema Front-End.
+        </p>
+      </div>
+
+      <a href="./src/docs/DavySantos_CVfront.pdf" download class="cv-btn">
+        <i class="fa-solid fa-download"></i> Baixar CV
+      </a>
+    </div>
+  </section>
+
+
+  <!--Tecnologias-->
+  <section id="techs">
+    <h1 class="techs__title"><i class="fa-solid fa-gears"></i>Tecnologias</h1>
+    <div class="tech_icons">
+      <div class="icon-row1">
+        <img class="icon" src="./src/IMG/logoHTML.png" alt="logo HTML5">
+        <img class="icon" src="./src/IMG/logoCSS.png" alt="logo CSS">
+        <img class="icon" src="./src/IMG/logoJs.png" alt="logo JavaScript">
+      </div>
+      <div class="icon-row2">
+        <img class="icon" src="./src/IMG/logoGit.png" alt="logo Git">
+        <img class="icon" src="./src/IMG/logoGithub.png" alt="logo logoGitHub">
+      </div>
+    </div>
+  </section>
+
+  <!--Icones de https://icons8.com/-->
+  <!--Projetos-->
+  <section id="projects">
+    <h2 class="projects__title"><i class="fa-solid fa-folder-open"></i>Projetos</h2>
+    <div class="projects-container">
+      <div class="project-card" style="background-image: url('./src/IMG/MemoryGame.jpg')">
+        <a href="https://davy-santos.github.io/Memory-game/" target="_blank">
+          <div class="overlay">
+            <h2>Jogo da Memória (Memory Game)</h2>
+          </div>
+        </a>
+      </div>
+      <div class="project-card" style="background-image: url('./src/IMG/magickaiProjeto.png')">
+        <a href="https://davy-santos.github.io/Magickai/" target="_blank">
+          <div class="overlay">
+            <h2>Magickai</h2>
+          </div>
+        </a>
+      </div>
+      <div class="project-card" style="background-image: url('./src/IMG/spotifyProject.png')">
+        <a href="https://davy-santos.github.io/imersao-front-end/" target="_blank">
+          <div class="overlay">
+            <h2>Cópia Spotify</h2>
+          </div>
+        </a>
+      </div>
+      <div class="project-card" style="background-image: url('./src/IMG/API_Clima.png')">
+        <a href="https://davy-santos.github.io/API-clima/" target="_blank">
+          <div class="overlay">
+            <h2>API-Clima</h2>
+          </div>
+        </a>
+      </div>
+  </section>
+  <button id="backToTop" title="Voltar ao topo">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <footer class="rodape">@ Davy-Santos</footer>
+
+  <script src="./src/js/script.js"></script>
+
+</body>
+
+</html>
